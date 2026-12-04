@@ -191,16 +191,16 @@ export default function ContactClient() {
                   </div>
                   <div>
                     <span style={{ color: "var(--text-secondary)", fontSize: "0.8rem" }}>Team & Logistics: </span>
-                    <a href="mailto:team@onemillionmanworship.com" style={{ color: "var(--primary-gold)", fontWeight: 700 }}>
-                      team@onemillionmanworship.com
+                    <a href="mailto:support@onemillionmanworship.com" style={{ color: "var(--primary-gold)", fontWeight: 700 }}>
+                      support@onemillionmanworship.com
                     </a>
                   </div>
-                  <div>
+                  {/* <div>
                     <span style={{ color: "var(--text-secondary)", fontSize: "0.8rem" }}>Administration: </span>
                     <a href="mailto:admin@onemillionmanworship.com" style={{ color: "#3b82f6", fontWeight: 700 }}>
                       admin@onemillionmanworship.com
                     </a>
-                  </div>
+                  </div> */}
                 </div>
               </div>
             </div>

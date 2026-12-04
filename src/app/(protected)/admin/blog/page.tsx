@@ -28,6 +28,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { toast } from "@/components/ui/sonner";
 import MarkdownRenderer from "@/components/MarkdownRenderer";
+import ImageUpload from "@/components/admin/ImageUpload";
 
 interface PostRecord {
   _id: string;
@@ -191,7 +192,8 @@ export default function AdminBlogPage() {
                 authorRole: "Media Team",
                 tags: ["One Million Man Worship", "2026", "Gospel"],
                 published: true,
-                coverImage: "/assets/2026/1MMW 2026 MAIN SQ.png",
+                coverImage: "",
+                // coverImage: "/assets/2026/1MMW 2026 MAIN SQ.png",
               });
               setIsModalOpen(true);
             }}
@@ -320,38 +322,33 @@ export default function AdminBlogPage() {
                 />
               </div>
 
-              <div className="grid grid-cols-2 gap-4">
-                <div>
-                  <label className="block text-xs font-semibold text-slate-400 mb-1">Category</label>
-                  <select
-                    value={editingPost.category || "News"}
-                    onChange={(e) =>
-                      setEditingPost({
-                        ...editingPost,
-                        category: e.target.value as PostRecord["category"],
-                      })
-                    }
-                    className="w-full px-4 py-2 bg-slate-950 border border-slate-800 rounded-xl text-sm text-white"
-                  >
-                    <option value="News">News</option>
-                    <option value="Announcement">Announcement</option>
-                    <option value="Article">Article</option>
-                    <option value="Recap">Recap</option>
-                    <option value="Devotional">Devotional</option>
-                  </select>
-                </div>
-                <div>
-                  <label className="block text-xs font-semibold text-slate-400 mb-1">
-                    Cover Image URL
-                  </label>
-                  <input
-                    type="text"
-                    value={editingPost.coverImage || ""}
-                    onChange={(e) => setEditingPost({ ...editingPost, coverImage: e.target.value })}
-                    className="w-full px-4 py-2 bg-slate-950 border border-slate-800 rounded-xl text-sm text-white"
-                  />
-                </div>
+              <div>
+                <label className="block text-xs font-semibold text-slate-400 mb-1">Category</label>
+                <select
+                  value={editingPost.category || "News"}
+                  onChange={(e) =>
+                    setEditingPost({
+                      ...editingPost,
+                      category: e.target.value as PostRecord["category"],
+                    })
+                  }
+                  className="w-full px-4 py-2 bg-slate-950 border border-slate-800 rounded-xl text-sm text-white"
+                >
+                  <option value="News">News</option>
+                  <option value="Announcement">Announcement</option>
+                  <option value="Article">Article</option>
+                  <option value="Recap">Recap</option>
+                  <option value="Devotional">Devotional</option>
+                </select>
               </div>
+
+              {/* Cover Image Uploader to Firebase Storage */}
+              <ImageUpload
+                label="Article Cover Image"
+                value={editingPost.coverImage || ""}
+                onChange={(url) => setEditingPost({ ...editingPost, coverImage: url })}
+                folder="blog/covers"
+              />
 
               <div>
                 <label className="block text-xs font-semibold text-slate-400 mb-1">Excerpt</label>
@@ -374,22 +371,20 @@ export default function AdminBlogPage() {
                     <button
                       type="button"
                       onClick={() => setEditorTab("write")}
-                      className={`flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-semibold transition ${
-                        editorTab === "write"
-                          ? "bg-amber-500 text-slate-950 shadow"
-                          : "text-slate-400 hover:text-white"
-                      }`}
+                      className={`flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-semibold transition ${editorTab === "write"
+                        ? "bg-amber-500 text-slate-950 shadow"
+                        : "text-slate-400 hover:text-white"
+                        }`}
                     >
                       <FileEdit className="w-3.5 h-3.5" /> Write
                     </button>
                     <button
                       type="button"
                       onClick={() => setEditorTab("preview")}
-                      className={`flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-semibold transition ${
-                        editorTab === "preview"
-                          ? "bg-amber-500 text-slate-950 shadow"
-                          : "text-slate-400 hover:text-white"
-                      }`}
+                      className={`flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-semibold transition ${editorTab === "preview"
+                        ? "bg-amber-500 text-slate-950 shadow"
+                        : "text-slate-400 hover:text-white"
+                        }`}
                     >
                       <Eye className="w-3.5 h-3.5" /> Live Preview
                     </button>

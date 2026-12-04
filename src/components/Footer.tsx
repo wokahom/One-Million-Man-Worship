@@ -39,7 +39,7 @@ export default function Footer() {
                 <InstagramIcon size={17} />
               </a>
               <a
-                href="https://https://www.facebook.com/onemillionmanworshipph/"
+                href="https://www.facebook.com/onemillionmanworshipph/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-icon"
@@ -140,20 +140,20 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="mailto:team@onemillionmanworship.com"
+                  href="mailto:support@onemillionmanworship.com"
                   style={{ display: "flex", alignItems: "center", gap: 6, fontSize: "0.85rem" }}
                 >
-                  <Mail size={13} color="var(--primary-gold)" /> team@onemillionmanworship.com
+                  <Mail size={13} color="var(--primary-gold)" /> support@onemillionmanworship.com
                 </a>
               </li>
-              <li>
+              {/* <li>
                 <a
                   href="mailto:admin@onemillionmanworship.com"
                   style={{ display: "flex", alignItems: "center", gap: 6, fontSize: "0.85rem" }}
                 >
                   <Mail size={13} color="#3b82f6" /> admin@onemillionmanworship.com
                 </a>
-              </li>
+              </li> */}
               <li style={{ marginTop: 6, display: "flex", alignItems: "center", gap: 6, fontSize: "0.82rem", color: "var(--text-secondary)" }}>
                 <MapPin size={13} color="#ef4444" /> Yakubu Gowon Stadium, Elekahia, Port Harcourt
               </li>

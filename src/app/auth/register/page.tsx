@@ -173,7 +173,7 @@ export default function RegisterPage() {
                 <Input
                   type="email"
                   required
-                  placeholder="admin@onemillionmanworship.com"
+                  placeholder="support@onemillionmanworship.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   style={{ paddingLeft: 42 }}

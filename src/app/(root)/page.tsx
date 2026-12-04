@@ -1130,7 +1130,7 @@ export default function HomePage() {
                       📞 Hospitality Hotline
                     </h4>
                     <p style={{ color: "var(--text-secondary)", fontSize: "0.86rem", lineHeight: 1.6, margin: 0 }}>
-                      For specialized group transportation, interstate delegations, or accommodation booking assistance, email <strong>team@onemillionmanworship.com</strong>.
+                      For specialized group transportation, interstate delegations, or accommodation booking assistance, email <strong>support@onemillionmanworship.com</strong>.
                     </p>
                   </div>
                 </div>

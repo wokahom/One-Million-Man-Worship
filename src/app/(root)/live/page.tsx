@@ -437,7 +437,7 @@ export default function LivePage() {
                 </a>
                 <span style={{ color: "var(--border-glass)" }}>|</span>
                 <a
-                  href="https://https://www.facebook.com/onemillionmanworshipph/"
+                  href="https://www.facebook.com/onemillionmanworshipph/"
                   target="_blank"
                   rel="noopener noreferrer"
                   style={{

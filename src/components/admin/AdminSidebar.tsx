@@ -127,7 +127,7 @@ export default function AdminSidebar() {
                   {user?.name || "Administrator"}
                 </span>
                 <span className="text-[11px] text-slate-400 truncate block">
-                  {user?.email || "admin@onemillionmanworship.com"}
+                  {user?.email || "support@onemillionmanworship.com"}
                 </span>
               </div>
             </div>

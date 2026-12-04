@@ -217,7 +217,7 @@ export default function Header() {
                 <BsInstagram size={16} />
               </a> */}
               {/* <a
-                href="https://https://www.facebook.com/onemillionmanworshipph/"
+                href="https://www.facebook.com/onemillionmanworshipph/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-icon"
